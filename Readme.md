@@ -1,10 +1,7 @@
 
 # 🤖 Chatbot NLP Assistant
 
-<img src="https://img.shields.io/badge/python-3.9+-blue.svg?style=flat-square" alt="Python"/>
-<img src="https://img.shields.io/badge/Streamlit-Enabled-red.svg?style=flat-square"/>
-<img src="https://img.shields.io/badge/nltk-enabled-green?style=flat-square" alt="nltk"/>
-<img src="https://img.shields.io/badge/scikit--learn-ML-yellow.svg?style=flat-square"/>
+<img src="https://img.shields.io/badge/python-3.9+-blue.svg?style=flat-square" alt="Python"/>  <img src="https://img.shields.io/badge/Streamlit-Enabled-red.svg?style=flat-square"/>  <img src="https://img.shields.io/badge/nltk-enabled-green?style=flat-square" alt="nltk"/>  <img src="https://img.shields.io/badge/scikit--learn-ML-yellow.svg?style=flat-square"/>
 
 A smart and modular conversational AI assistant, built with **Python**, classic NLP and machine learning (scikit-learn), and hosted via a modern **Streamlit** web interface. Perfect for natural dialogue, intent recognition, and easily customizable conversation logic.
 
